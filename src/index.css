@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Manrope', sans-serif;
+
+  --color-primary: #00AEEF;
+  --color-primary-dark: #00658d;
+  --color-primary-light: #c6e7ff;
+  --color-secondary: #FF8C00;
+  --color-secondary-dark: #904d00;
+  --color-secondary-light: #ffdcc3;
+  --color-tertiary: #FFD700;
+  --color-accent-orange: #DB8056;
+
+  --color-surface: #f4faff;
+  --color-surface-low: #ecf5fb;
+  --color-surface-container: #e6eff5;
+  --color-surface-white: #ffffff;
+
+  --color-on-surface: #141d21;
+  --color-on-surface-variant: #3e4850;
+  --color-outline: #6e7881;
+  --color-outline-variant: #bdc8d1;
+
+  --color-sky-tint: #F0F9FF;
+
+  --color-error: #ba1a1a;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2rem;
+  --radius-full: 9999px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Manrope', sans-serif;
+  background-color: #141d21;
+  color: #141d21;
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  background: #141d21;
+}
+
+.glass-nav {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.9);
+  border-top: 1px solid rgba(0, 174, 239, 0.12);
+}
+
+.card-shadow { box-shadow: 0 2px 12px rgba(0, 174, 239, 0.08); }
+.card-shadow-hover:hover { box-shadow: 0 4px 24px rgba(0, 174, 239, 0.18); transition: box-shadow 0.2s; }
+
+.scrollbar-none::-webkit-scrollbar { display: none; }
+.scrollbar-none { -ms-overflow-style: none; scrollbar-width: none; }
